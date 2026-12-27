@@ -1,2 +1,2 @@
 hi
-<!-- JetBrains AI -->
+<!-- CodeRabbit -->
